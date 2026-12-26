@@ -1,4 +1,15 @@
-import { Routes } from '@angular/router';
+import { inject } from '@angular/core';
+import { CanActivateFn, Router, Routes } from '@angular/router';
+import { AuthService } from './services/auth.service';
+
+const authGuard: CanActivateFn = () => {
+  const authService = inject(AuthService);
+  const router = inject(Router);
+
+  return authService.isAuthenticated()
+    ? true
+    : router.createUrlTree(['/login']);
+};
 
 export const routes: Routes = [
   {
@@ -12,6 +23,7 @@ export const routes: Routes = [
   },
   {
     path: 'dashboard',
+    canActivate: [authGuard],
     loadComponent: () => import('./components/smart-atm-dashboard/smart-atm-dashboard.component').then(m => m.SmartAtmDashboardComponent)
   },
   {
