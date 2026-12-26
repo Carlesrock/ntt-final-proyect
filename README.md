@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 # 🏦 Banco Online Fullstack - Guía del Proyecto
-=======
 
 #Role 
 
@@ -15,10 +13,7 @@
     - Alejandro Izquierdo Baeza
 
 
-
-
 # 🏦 Banco Online - API REST Backend (Spring Boot)
->>>>>>> 50da52878efc6d7de951ef1d6ab07f15b646f5cd
 
 Este repositorio contiene la simulación completa de una plataforma de **Banco Online** integrada. Se compone de un front-end desarrollado en **Angular** (interfaz de cajero inteligente/dashboard) y un back-end en **Spring Boot** (servicios de persistencia y API REST con base de datos H2 en memoria).
 
